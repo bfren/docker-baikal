@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.8] - 2026-12-09
+
+### Changed
+
+- Baïkal updated to 0.13.1.
+- Base image updated to `bfren/nginx-php`
+  [10.0.8](https://github.com/bfren/docker-nginx-php/blob/v10.0.8/CHANGELOG.md), which moves to `bfren/nginx` 9.1.1.
+
 ## [3.0.7] - 2026-12-06
 
 ### Changed
@@ -81,6 +89,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Images are built and published by the shared `bfren/docker` build workflow (`build.yml`), replacing the separate
   `dev.yml` and `publish.yml` workflows.
 
+[3.0.8]: https://github.com/bfren/docker-baikal/compare/v3.0.7...v3.0.8
 [3.0.7]: https://github.com/bfren/docker-baikal/compare/v3.0.6...v3.0.7
 [3.0.6]: https://github.com/bfren/docker-baikal/compare/v3.0.5...v3.0.6
 [3.0.5]: https://github.com/bfren/docker-baikal/compare/v3.0.4...v3.0.5
